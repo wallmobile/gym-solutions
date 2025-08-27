@@ -1,0 +1,414 @@
+{
+  "male": {
+    "back_body_parts": [
+      {
+        "BodyPartId": "5",
+        "name": "Back",
+        "displayName": {
+          "en": "Back",
+          "hi": "पीठ",
+          "mr": "पाठी",
+          "ml": "പിഠം",
+          "pa": "ਪਿੱਠ",
+          "ja": "背中",
+          "id": "Punggung",
+          "gu": "પીઠ",
+          "kn": "ಮುಡ",
+          "or": "ପିଠ",
+          "ta": "முதுகு",
+          "th": "หลัง",
+          "te": "పిఠి"
+        },
+        "path": "assets/body_parts/male/back/back.svg"
+      },
+      {
+        "BodyPartId": "9",
+        "name": "Calves",
+        "displayName": {
+          "en": "Calves",
+          "hi": "पिंडली",
+          "mr": "पिंडली",
+          "ml": "പെട്ടികൈകൾ",
+          "pa": "ਪਿੰਡਲੀ",
+          "ja": "ふくらはぎ",
+          "id": "Betis",
+          "gu": "પિંડલી",
+          "kn": "ಕಾಲುಮೇಲಿನ ಭಾಗ",
+          "or": "ପିଠ",
+          "ta": "அடி",
+          "th": "น่อง",
+          "te": "పాదం"
+        },
+        "path": "assets/body_parts/male/back/calves.svg"
+      },
+      {
+        "BodyPartId": "10",
+        "name": "Hamstrings",
+        "displayName": {
+          "en": "Hamstrings",
+          "hi": "हैमस्ट्रिंग्स",
+          "mr": "हॅमस्ट्रिंग",
+          "ml": "ഹാംസ്ട്രിങ്ങ്",
+          "pa": "ਹੈਮਸਟ੍ਰਿੰਗ",
+          "ja": "ハムストリングス",
+          "id": "Hamstring",
+          "gu": "હેમસ્ટ્રિંગ",
+          "kn": "ಹ್ಯಾಮ್‌ಸ್ಟ್ರಿಂಗ್",
+          "or": "ହାମସ୍ଟ୍ରିଂ",
+          "ta": "ஹாம்ஸ்டிரிங்",
+          "th": "กล้ามเนื้อแฮมสตริง",
+          "te": "హ్యామ్‌స్ట్రింగ్"
+        },
+        "path": "assets/body_parts/male/back/hamstring.svg"
+      },
+      {
+        "BodyPartId": "4",
+        "name": "Triceps",
+        "displayName": {
+          "en": "Triceps",
+          "hi": "ट्राइसेप्स",
+          "mr": "ट्रायसेप्स",
+          "ml": "ട്രൈസെപ്സ്",
+          "pa": "ਟ੍ਰਾਈਸੈਪਸ",
+          "ja": "三頭筋",
+          "id": "Trisep",
+          "gu": "ટ્રાઇસેપ્સ",
+          "kn": "ಟ್ರೈಸೆಪ್ಸ್",
+          "or": "ଟ୍ରାଇସେପ୍ସ",
+          "ta": "டிரைசெப்ஸ்",
+          "th": "ไตรเซ็ปส์",
+          "te": "ట్రైసెప్స్"
+        },
+        "path": "assets/body_parts/male/back/triceps.svg"
+      }
+    ],
+    "front_body_parts": [
+      {
+        "BodyPartId": "12",
+        "name": "Abs",
+        "displayName": {
+          "en": "Abs",
+          "hi": "एब्स",
+          "mr": "एब्स",
+          "ml": "ആബ്സ്",
+          "pa": "ਐਬਸ",
+          "ja": "腹筋",
+          "id": "Abs",
+          "gu": "એબ્સ",
+          "kn": "ಆಬ್ಸ್",
+          "or": "ଏବ୍ସ",
+          "ta": "அப்ஸ்",
+          "th": "กล้ามเนื้อท้อง",
+          "te": "ఎబ్స్"
+        },
+        "path": "assets/body_parts/male/front/abs.svg"
+      },
+      {
+        "BodyPartId": "6",
+        "name": "Biceps",
+        "displayName": {
+          "en": "Biceps",
+          "hi": "बाइसेप्स",
+          "mr": "बायसेप्स",
+          "ml": "ബൈസെപ്‌സ്",
+          "pa": "ਬਾਇਸੈਪਸ",
+          "ja": "二頭筋",
+          "id": "Bisep",
+          "gu": "બાઇસેપ્સ",
+          "kn": "ಬೈಸೆಪ್ಸ್",
+          "or": "ବାଇସେପ୍ସ",
+          "ta": "பைசெப்ஸ்",
+          "th": "บิเซ็ป",
+          "te": "బైసెప్స్"
+        },
+        "path": "assets/body_parts/male/front/biceps.svg"
+      },
+      {
+        "BodyPartId": "1",
+        "name": "Chest",
+        "displayName": {
+          "en": "Chest",
+          "hi": "छाती",
+          "mr": "छाती",
+          "ml": "ചസ്തി",
+          "pa": "ਚੇਸਟ",
+          "ja": "胸",
+          "id": "Dada",
+          "gu": "છાતી",
+          "kn": "ಮೆದುಳು",
+          "or": "ଚେଷ୍ଟ",
+          "ta": "செஸ்ட்",
+          "th": "หน้าอก",
+          "te": "చెస్ట్"
+        },
+        "path": "assets/body_parts/male/front/chest.svg"
+      },
+      {
+        "BodyPartId": "7",
+        "name": "Full legs",
+        "displayName": {
+          "en": "Full legs",
+          "hi": "पूर्ण पैर",
+          "mr": "पूर्ण पाय",
+          "ml": "പൂർണ്ണ കാലുകൾ",
+          "pa": "ਪੂਰਾ ਲੱਗ",
+          "ja": "フルレッグ",
+          "id": "Kaki Penuh",
+          "gu": "પૂર્ણ પગ",
+          "kn": "ಪೂರ್ಣ ಕಾಲುಗಳು",
+          "or": "ପୂର୍ଣ୍ଣ ପାଁଜା",
+          "ta": "முழு கால்கள்",
+          "th": "ขาเต็ม",
+          "te": "పూర్తి కాళ్లు"
+        },
+        "path": "assets/body_parts/male/front/full_legs.svg"
+      },
+      {
+        "BodyPartId": "8",
+        "name": "Quadriceps",
+        "displayName": {
+          "en": "Quadriceps",
+          "hi": "क्वाड्रिसेप्स",
+          "mr": "क्वाड्रिसेप्स",
+          "ml": "ക്വാഡ്രിസെപ്സ്",
+          "pa": "ਕਵਾਡ੍ਰਿਸੈਪਸ",
+          "ja": "大腿四頭筋",
+          "id": "Kuadrisep",
+          "gu": "ક્વાડ્રિસેપ્સ",
+          "kn": "ಕ್ವಾಡ್ರಿಸೆಪ್ಸ್",
+          "or": "କ୍ୱାଡ୍ରିସେପ୍ସ",
+          "ta": "க்வாட்ரிசெப்ஸ்",
+          "th": "กล้ามเนื้อควอดริเซฟ",
+          "te": "క్వాడ్రిసెప్స్"
+        },
+        "path": "assets/body_parts/male/front/quadriceps.svg"
+      },
+      {
+        "BodyPartId": "2",
+        "name": "Shoulder",
+        "displayName": {
+          "en": "Shoulder",
+          "hi": "कंधा",
+          "mr": "खांदा",
+          "ml": "പക്ഷേ",
+          "pa": "ਮੁੱਠੀ",
+          "ja": "肩",
+          "id": "Bahu",
+          "gu": "કાંધું",
+          "kn": "ಕೇಸರ",
+          "or": "କାନ୍ଧ",
+          "ta": "முனை",
+          "th": "ไหล่",
+          "te": "తొక"
+        },
+        "path": "assets/body_parts/male/front/shoulder.svg"
+      }
+    ]
+  },
+  "female": {
+    "back_body_parts": [
+      {
+        "BodyPartId": "5",
+        "name": "Back",
+        "displayName": {
+          "en": "Back",
+          "hi": "पीठ",
+          "mr": "पाठी",
+          "ml": "പിഠം",
+          "pa": "ਪਿੱਠ",
+          "ja": "背中",
+          "id": "Punggung",
+          "gu": "પીઠ",
+          "kn": "ಮುಡ",
+          "or": "ପିଠ",
+          "ta": "முதுகு",
+          "th": "หลัง",
+          "te": "పిఠి"
+        },
+        "path": "assets/body_parts/female/back/back.svg"
+      },
+      {
+        "BodyPartId": "9",
+        "name": "Calves",
+        "displayName": {
+          "en": "Calves",
+          "hi": "पिंडली",
+          "mr": "पिंडली",
+          "ml": "പെട്ടികൈകൾ",
+          "pa": "ਪਿੰਡਲੀ",
+          "ja": "ふくらはぎ",
+          "id": "Betis",
+          "gu": "પિંડલી",
+          "kn": "ಕಾಲುಮೇಲಿನ ಭಾಗ",
+          "or": "ପିଠ",
+          "ta": "அடி",
+          "th": "น่อง",
+          "te": "పాదం"
+        },
+        "path": "assets/body_parts/female/back/calves.svg"
+      },
+      {
+        "BodyPartId": "10",
+        "name": "Hamstrings",
+        "displayName": {
+          "en": "Hamstrings",
+          "hi": "हैमस्ट्रिंग्स",
+          "mr": "हॅमस्ट्रिंग",
+          "ml": "ഹാംസ്ട്രിങ്ങ്",
+          "pa": "ਹੈਮਸਟ੍ਰਿੰਗ",
+          "ja": "ハムストリングス",
+          "id": "Hamstring",
+          "gu": "હેમસ્ટ્રિંગ",
+          "kn": "ಹ್ಯಾಮ್‌ಸ್ಟ್ರಿಂಗ್",
+          "or": "ହାମସ୍ଟ୍ରିଂ",
+          "ta": "ஹாம்ஸ்டிரிங்",
+          "th": "กล้ามเนื้อแฮมสตริง",
+          "te": "హ్యామ్‌స్ట్రింగ్"
+        },
+        "path": "assets/body_parts/female/back/hamstring.svg"
+      },
+      {
+        "BodyPartId": "4",
+        "name": "Triceps",
+        "displayName": {
+          "en": "Triceps",
+          "hi": "ट्राइसेप्स",
+          "mr": "ट्रायसेप्स",
+          "ml": "ട്രൈസെപ്സ്",
+          "pa": "ਟ੍ਰਾਈਸੈਪਸ",
+          "ja": "三頭筋",
+          "id": "Trisep",
+          "gu": "ટ્રાઇસેપ્સ",
+          "kn": "ಟ್ರೈಸೆಪ್ಸ್",
+          "or": "ଟ୍ରାଇସେପ୍ସ",
+          "ta": "டிரைசெப்ஸ்",
+          "th": "ไตรเซ็ปส์",
+          "te": "ట్రైసెప్స్"
+        },
+        "path": "assets/body_parts/female/back/triceps.svg"
+      }
+    ],
+    "front_body_parts": [
+      {
+        "BodyPartId": "12",
+        "name": "Abs",
+        "displayName": {
+          "en": "Abs",
+          "hi": "एब्स",
+          "mr": "एब्स",
+          "ml": "ആബ്സ്",
+          "pa": "ਐਬਸ",
+          "ja": "腹筋",
+          "id": "Abs",
+          "gu": "એબ્સ",
+          "kn": "ಆಬ್ಸ್",
+          "or": "ଏବ୍ସ",
+          "ta": "அப்ஸ்",
+          "th": "กล้ามเนื้อท้อง",
+          "te": "ఎబ్స్"
+        },
+        "path": "assets/body_parts/female/front/abs.svg"
+      },
+      {
+        "BodyPartId": "6",
+        "name": "Biceps",
+        "displayName": {
+          "en": "Biceps",
+          "hi": "बाइसेप्स",
+          "mr": "बायसेप्स",
+          "ml": "ബൈസെപ്‌സ്",
+          "pa": "ਬਾਇਸੈਪਸ",
+          "ja": "二頭筋",
+          "id": "Bisep",
+          "gu": "બાઇસેપ્સ",
+          "kn": "ಬೈಸೆಪ್ಸ್",
+          "or": "ବାଇସେପ୍ସ",
+          "ta": "பைசெப்ஸ்",
+          "th": "บิเซ็ป",
+          "te": "బైసెప్స్"
+        },
+        "path": "assets/body_parts/female/front/biceps.svg"
+      },
+      {
+        "BodyPartId": "1",
+        "name": "Chest",
+        "displayName": {
+          "en": "Chest",
+          "hi": "छाती",
+          "mr": "छाती",
+          "ml": "ചസ്തി",
+          "pa": "ਚੇਸਟ",
+          "ja": "胸",
+          "id": "Dada",
+          "gu": "છાતી",
+          "kn": "ಮೆದುಳು",
+          "or": "ଚେଷ୍ଟ",
+          "ta": "செஸ்ட்",
+          "th": "หน้าอก",
+          "te": "చెస్ట్"
+        },
+        "path": "assets/body_parts/female/front/chest.svg"
+      },
+      {
+        "BodyPartId": "7",
+        "name": "Full legs",
+        "displayName": {
+          "en": "Full legs",
+          "hi": "पूर्ण पैर",
+          "mr": "पूर्ण पाय",
+          "ml": "പൂർണ്ണ കാലുകൾ",
+          "pa": "ਪੂਰਾ ਲੱਗ",
+          "ja": "フルレッグ",
+          "id": "Kaki Penuh",
+          "gu": "પૂર્ણ પગ",
+          "kn": "ಪೂರ್ಣ ಕಾಲುಗಳು",
+          "or": "ପୂର୍ଣ୍ଣ ପାଁଜା",
+          "ta": "முழு கால்கள்",
+          "th": "ขาเต็ม",
+          "te": "పూర్తి కాళ్లు"
+        },
+        "path": "assets/body_parts/female/front/full_legs.svg"
+      },
+      {
+        "BodyPartId": "8",
+        "name": "Quadriceps",
+        "displayName": {
+          "en": "Quadriceps",
+          "hi": "क्वाड्रिसेप्स",
+          "mr": "क्वाड्रिसेप्स",
+          "ml": "ക്വാഡ്രിസെപ്സ്",
+          "pa": "ਕਵਾਡ੍ਰਿਸੈਪਸ",
+          "ja": "大腿四頭筋",
+          "id": "Kuadrisep",
+          "gu": "ક્વાડ્રિસેપ્સ",
+          "kn": "ಕ್ವಾಡ್ರಿಸೆಪ್ಸ್",
+          "or": "କ୍ୱାଡ୍ରିସେପ୍ସ",
+          "ta": "க்வாட்ரிசெப்ஸ்",
+          "th": "กล้ามเนื้อควอดริเซฟ",
+          "te": "క్వాడ్రిసెప్స్"
+        },
+        "path": "assets/body_parts/female/front/quadriceps.svg"
+      },
+      {
+        "BodyPartId": "2",
+        "name": "Shoulder",
+        "displayName": {
+          "en": "Shoulder",
+          "hi": "कंधा",
+          "mr": "खांदा",
+          "ml": "പക്ഷേ",
+          "pa": "ਮੁੱਠੀ",
+          "ja": "肩",
+          "id": "Bahu",
+          "gu": "કાંધું",
+          "kn": "ಕೇಸರ",
+          "or": "କାନ୍ଧ",
+          "ta": "முனை",
+          "th": "ไหล่",
+          "te": "తొక"
+        },
+        "path": "assets/body_parts/female/front/shoulder.svg"
+      }
+    ]
+  }
+}

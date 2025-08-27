@@ -1,0 +1,98 @@
+{
+  "project_info": {
+    "project_number": "680227147351",
+    "project_id": "pro-ultimate-gyms",
+    "storage_bucket": "pro-ultimate-gyms.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680227147351:android:f720a7c0a422fff5171d12",
+        "android_client_info": {
+          "package_name": "com.ydl.proultimategyms"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "680227147351-ircau1oqmmut18188vfh4jfvihbm8tvc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ydl.proultimategyms",
+            "certificate_hash": "ca8c9a1b60eee17368f13fe23d449a095b19834a"
+          }
+        },
+        {
+          "client_id": "680227147351-tpgqsb1vvnkbcdug54iv4su32cf5pt5d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ydl.proultimategyms",
+            "certificate_hash": "6b211976ecb532139ad1a82bce1de4df09f24dff"
+          }
+        },
+        {
+          "client_id": "680227147351-mb93bk1s75ssh30kei53pv5fu8lustf2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBftis-FHFTdUbbNFQwxmWJ5lg8r3AD3d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "680227147351-mb93bk1s75ssh30kei53pv5fu8lustf2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "680227147351-nv0qigorv671mbqbs6vk4rm1427f1vue.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ydl.proultimategyms"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:680227147351:android:20f5cec8198e8ed4171d12",
+        "android_client_info": {
+          "package_name": "com.ydl.proultimategymscoach"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "680227147351-mb93bk1s75ssh30kei53pv5fu8lustf2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBftis-FHFTdUbbNFQwxmWJ5lg8r3AD3d0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "680227147351-mb93bk1s75ssh30kei53pv5fu8lustf2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "680227147351-nv0qigorv671mbqbs6vk4rm1427f1vue.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ydl.proultimategyms"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

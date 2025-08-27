@@ -1,0 +1,176 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) {
+    flutterVersionCode = '1'
+}
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) {
+    flutterVersionName = '1.0'
+}
+
+//
+def proUltimateGymsProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('proultimategyms.properties')
+if (keystorePropertiesFile.exists()) {
+    proUltimateGymsProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+def universalKeystoreProperties = new Properties()
+def universalKeystorePropertiesFile = rootProject.file('universalgyms.properties')
+if (universalKeystorePropertiesFile.exists()) {
+    universalKeystoreProperties.load(new FileInputStream(universalKeystorePropertiesFile))
+}
+//
+android {
+    namespace "com.ydl.proultimategyms"
+   //namespace "com.example.strong_kiddo"
+    //---------------------------- Flavors Section Start --------------------------------
+
+    flavorDimensions "customer_app" // we can give any name
+
+    signingConfigs {
+
+        proultimategyms {
+            keyAlias proUltimateGymsProperties['keyAlias']
+            keyPassword proUltimateGymsProperties['keyPassword']
+            storeFile file(proUltimateGymsProperties['storeFile'])
+            storePassword proUltimateGymsProperties['storePassword']
+        }
+        universal {
+            keyAlias universalKeystoreProperties['keyAlias']
+            keyPassword universalKeystoreProperties['keyPassword']
+            storeFile file(universalKeystoreProperties['storeFile'])
+            storePassword universalKeystoreProperties['storePassword']
+        }
+        /*release {
+            storeFile file('C:/Users/yourd/yourdeadlift_member_app.jks')
+            storePassword 'ARC16269$^'
+            keyPassword 'ARC16269$^'
+            keyAlias = 'ydl_member_app'
+        }*/
+
+       /* release {
+            keyAlias keystoreProperties['keyAlias']
+            keyPassword keystoreProperties['keyPassword']
+            storeFile keystoreProperties['storeFile'] ? file(keystoreProperties['storeFile']) : null
+            storePassword keystoreProperties['storePassword']
+        }*/
+    }
+
+    productFlavors {
+
+        universalcustomerapp {
+            dimension "customer_app"
+            applicationId "com.gyms.proultimateuniversalapp"
+            resValue "string", "app_name", "My Gyms Solution"
+            manifestPlaceholders.app_name = "My Gyms Solution"
+            versionCode 1
+            versionName "1.0"
+            signingConfig signingConfigs.universal
+        }
+
+        proultimategyms {
+            dimension "customer_app"
+            applicationId "com.ydl.proultimategyms"
+            resValue "string", "app_name", "Pro Ultimate Gyms"
+            manifestPlaceholders.app_name = "Pro Ultimate Gyms"
+            versionCode 1
+            versionName "1.0"
+            signingConfig signingConfigs.proultimategyms
+        }
+
+
+    }
+
+    //---------------------------- Flavors Section End --------------------------------
+
+//    namespace "com.example.strong_kiddo"
+    compileSdkVersion 35
+    ndkVersion "26.1.10909125"
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(17)
+        }
+    }
+
+    defaultConfig {
+        applicationId "com.ydl.strong_kiddo"
+        minSdkVersion 28
+        targetSdkVersion 35
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+        multiDexEnabled true
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+
+            // Use ProGuard/R8 configuration files
+         //   proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+
+            // Enforce signing with the flavor’s signing config at build time
+            // signingConfig is automatically picked from flavor
+            // If you want, optionally:
+            // signingConfig signingConfigs.flavor1 (or flavor2)
+
+            // Enable zipAlign for release builds (default is true)
+            zipAlignEnabled true
+        }
+        debug {
+            debuggable true
+            minifyEnabled false
+            shrinkResources false
+            jniDebuggable true
+        }
+    }
+
+
+    flutter {
+        source '../..'
+    }
+
+    repositories {
+        mavenCentral()
+    }
+
+//    apply plugin: 'com.google.gms.google-services'
+    dependencies {
+        implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
+       /* implementation(platform("com.google.firebase:firebase-bom:33.6.0"))
+        implementation("com.google.firebase:firebase-analytics-ktx")*/
+        implementation 'com.google.android.gms:play-services-auth:21.2.0'
+        implementation 'com.razorpay:checkout:1.6.41'
+       // implementation 'com.google.firebase:firebase-appcheck-safetynet:16.0.0'
+    }
+}
+tasks.withType(JavaCompile) {
+    options.compilerArgs << "-Xlint:-options"
+}

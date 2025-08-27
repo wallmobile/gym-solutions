@@ -1,0 +1,2272 @@
+{
+  "home_page_quotes": [
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    },
+    {
+      "Message": "The last three or four reps is what makes the muscle grow.",
+      "Author": "Arnold Schwarzenegger"
+    },
+    {
+      "Message": "Strength does not come from physical capacity. It comes from an indomitable will.",
+      "Author": "Mahatma Gandhi"
+    },
+    {
+      "Message": "Don't limit your challenges, challenge your limits.",
+      "Author": ""
+    },
+    {
+      "Message": "Do something today that your future self will thank you for.",
+      "Author": "Sean Patrick Flanery"
+    },
+    {
+      "Message": "The pain you feel today will be the strength you feel tomorrow.",
+      "Author": ""
+    },
+    {
+      "Message": "Take care of your body. It's the only place you have to live.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "Nothing will work unless you do.",
+      "Author": "Maya Angelou"
+    },
+    {
+      "Message": "The only way to achieve the impossible is to believe it is possible.",
+      "Author": "Charles Kingsleigh"
+    },
+    {
+      "Message": "Tough times never last, but tough people do.",
+      "Author": "Dr. Robert Schuller"
+    },
+    {
+      "Message": "Don't stop until you're proud.",
+      "Author": ""
+    },
+    {
+      "Message": "I don't stop when I'm tired. I stop when I'm done.",
+      "Author": "David Goggins"
+    },
+    {
+      "Message": "Don't focus on the pain. Focus on the progress.",
+      "Author": "Dwayne Johnson"
+    },
+    {
+      "Message": "If you think lifting is dangerous, try being weak. Being weak is dangerous.",
+      "Author": "Bret Contreras"
+    },
+    {
+      "Message": "Winners train, losers complain.",
+      "Author": "Robin Sharma"
+    },
+    {
+      "Message": "You will never know your limits until you push yourself to them.",
+      "Author": "K. Bromberg"
+    },
+    {
+      "Message": "Fall in love with taking care of yourself. Mind. Body. Spirit.",
+      "Author": ""
+    },
+    {
+      "Message": "Pain is temporary. Quitting lasts forever.",
+      "Author": "Lance Armstrong"
+    },
+    {
+      "Message": "It's not about being the best. It's about being better than you were yesterday.",
+      "Author": "Jigoro Kano"
+    },
+    {
+      "Message": "Believe in yourself and all that you are.",
+      "Author": "Christian D. Larson"
+    },
+    {
+      "Message": "Don't be afraid to fail. Be afraid of never trying.",
+      "Author": ""
+    },
+    {
+      "Message": "Movement is a medicine for creating change in a person's physical, emotional, and mental states.",
+      "Author": "Carol Welch"
+    },
+    {
+      "Message": "Exercise is king. Nutrition is queen.",
+      "Author": "Jack LaLanne"
+    },
+    {
+      "Message": "Our bodies are our gardens \u2013 our wills are our gardeners.",
+      "Author": "William Shakespeare"
+    },
+    {
+      "Message": "Excuses don't kill the fat, exercises do.",
+      "Author": "Amit Kalantri"
+    },
+    {
+      "Message": "Fitness is not about being better than someone else.",
+      "Author": "Khloe Kardashian"
+    },
+    {
+      "Message": "To keep the body in good health is a duty.",
+      "Author": "Buddha"
+    },
+    {
+      "Message": "Bodybuilding is an art, your body is the canvas.",
+      "Author": "Kai Greene"
+    },
+    {
+      "Message": "Of course it's hard. It's supposed to be hard.",
+      "Author": "Tom Hanks"
+    },
+    {
+      "Message": "If you're tired of starting over, stop giving up.",
+      "Author": "Shia LaBeouf"
+    },
+    {
+      "Message": "Exercise is a celebration of what your body can do.",
+      "Author": "Women's Health UK"
+    },
+    {
+      "Message": "Respect your body. It's the only one you get.",
+      "Author": ""
+    },
+    {
+      "Message": "Workouts are like life. The harder it is, the stronger you become.",
+      "Author": ""
+    },
+    {
+      "Message": "A healthy mind resides in a healthy body.",
+      "Author": "Manu Bennett"
+    },
+    {
+      "Message": "Do not let what you cannot do interfere with what you can do.",
+      "Author": "John Wooden"
+    },
+    {
+      "Message": "Train hard, turn up, run your best.",
+      "Author": "Usain Bolt"
+    },
+    {
+      "Message": "I feel an endless need to learn, to improve, to evolve.",
+      "Author": "Cristiano Ronaldo"
+    },
+    {
+      "Message": "Life begins at the end of your comfort zone.",
+      "Author": "Neale Donald Walsch"
+    },
+    {
+      "Message": "Discipline is the bridge between goals and accomplishment.",
+      "Author": "Jim Rohn"
+    },
+    {
+      "Message": "You don\u2019t have to be extreme, just consistent.",
+      "Author": ""
+    },
+    {
+      "Message": "A champion is someone who gets up when they can\u2019t.",
+      "Author": "Jack Dempsey"
+    },
+    {
+      "Message": "Well done is better than well said.",
+      "Author": "Benjamin Franklin"
+    },
+    {
+      "Message": "Your body can stand almost anything. It\u2019s your mind that you have to convince.",
+      "Author": ""
+    },
+    {
+      "Message": "Action is the foundational key to all success.",
+      "Author": "Pablo Picasso"
+    },
+    {
+      "Message": "Push yourself because no one else is going to do it for you.",
+      "Author": ""
+    },
+    {
+      "Message": "Success usually comes to those who are too busy to be looking for it.",
+      "Author": "Henry David Thoreau"
+    },
+    {
+      "Message": "The only bad workout is the one that didn\u2019t happen.",
+      "Author": ""
+    },
+    {
+      "Message": "Don\u2019t count the days, make the days count.",
+      "Author": "Muhammad Ali"
+    },
+    {
+      "Message": "Fitness is like a relationship. You can\u2019t cheat and expect it to work.",
+      "Author": ""
+    },
+    {
+      "Message": "Motivation gets you started. Habit keeps you going.",
+      "Author": "Jim Ryun"
+    },
+    {
+      "Message": "You miss 100% of the shots you don\u2019t take.",
+      "Author": "Wayne Gretzky"
+    }
+  ],
+  "diet_quotes": [
+    "Consistency is key. Small progress is still progress.",
+    "The journey of a thousand miles begins with a single step.",
+    "Tracking your progress is a celebration of your hard work.",
+    "You're not just tracking numbers—you're tracking your growth!",
+    "Every change, no matter how small, is a victory.",
+    "Trust the process. Your effort is paying off.",
+    "Progress may be slow, but quitting won’t make it faster.",
+    "The only bad workout is the one you didn’t do.",
+    "Focus on the process, not just the results.",
+    "Your future self will thank you for staying consistent today.",
+    "Tracking your measurements is more effective than relying on the scale alone.",
+    "Changes in body measurements often happen before the scale shows progress.",
+    "Stay consistent with your measurements to see the true changes over time.",
+    "Remember: muscle weighs more than fat, so focus on how you feel and your measurements!",
+    "Small changes in measurements can indicate big changes in health.",
+    "Taking measurements once a week can help you notice trends without focusing on day-to-day fluctuations.",
+    "Your weight is just one piece of the puzzle—measurements show the full picture!",
+    "Celebrate non-scale victories, like losing inches, feeling stronger, or fitting into your favorite clothes.",
+    "Take measurements around the same time of day each week for consistency.",
+    "Track your progress with a focus on how you feel, not just numbers.",
+    "Consistency today brings results tomorrow!",
+    "Your consistency in tracking makes success inevitable.",
+    "Don’t skip your measurements — they’re your personal roadmap to success!",
+    "Tracking your progress is a commitment to yourself!",
+    "The only way to know your progress is by measuring it.",
+    "Consistency builds results. Stay on track!",
+    "Small, consistent steps lead to big changes.",
+    "Today’s measurement could be your next breakthrough.",
+    "Each measurement is a reflection of your commitment.",
+    "Your hard work is showing, even when the scale doesn’t say so.",
+    "Success doesn’t happen overnight, but tracking can make sure you’re headed in the right direction.",
+    "Habits are the key to transformation. Keep tracking and stay consistent!",
+    "The difference between where you are and where you want to be is in your daily habits.",
+    "Your commitment to the process is what leads to lasting change.",
+    "A healthy habit is the foundation of sustainable progress.",
+    "Results take time—trust the process and track your journey.",
+    "Celebrate the small wins on your way to big results.",
+    "Daily tracking is a reminder that every step counts.",
+    "Progress is built on consistency, and your consistency is your power.",
+    "With every measurement you track, you’re getting closer to your goal.",
+    "The human body is constantly changing, and tracking helps you notice these changes.",
+    "Your body composition (fat vs. muscle) matters more than your weight.",
+    "It’s normal for your weight to fluctuate by a few pounds throughout the day.",
+    "Body measurements can help you identify areas of improvement and celebrate progress.",
+    "The body burns fat while you sleep — consistency is key to seeing results!",
+    "Your metabolism changes as you lose weight, so measuring can help you adjust your plan.",
+    "Muscle mass increases as you work out, which can offset weight loss—measure your inches!",
+    "Losing inches is often more important than losing pounds—track both!",
+    "Strength training builds muscle, which can result in a lower body fat percentage.",
+    "Gaining muscle can help you burn more calories even at rest.",
+    "Your weight doesn’t define your fitness level — muscle mass and body measurements do!",
+    "Regular tracking helps adjust your workouts to fit your goals.",
+    "Workouts affect body measurements faster than the scale.",
+    "Even if the scale doesn’t change much, your body measurements will tell a different story.",
+    "Building muscle increases your metabolism, making your body burn more fat.",
+    "Consistency in exercise and tracking is the best way to achieve lasting body changes.",
+    "Track your progress with love and patience — your body is a work in progress.",
+    "Be proud of every inch you lose and every measurement you gain.",
+    "Your worth isn’t defined by the numbers on the scale.",
+    "Celebrate the journey, not just the destination.",
+    "Every small change is a victory on your wellness journey.",
+    "The best project you can work on is yourself.",
+    "Stay consistent, stay patient — change takes time.",
+    "Your body is strong, and every step you take is a step toward a healthier you.",
+    "Focus on feeling good, not just looking good.",
+    "Celebrate your body and its progress every step of the way.",
+    "Success is the sum of small efforts, repeated day in and day out.",
+    "Your efforts today will pay off tomorrow.",
+    "You are stronger than you think. Keep tracking, keep going!",
+    "Every measurement is a reflection of your hard work and dedication.",
+    "The scale might not always reflect your progress — but your measurements will!",
+    "Trust in yourself, trust in your journey, and trust in the power of consistency.",
+    "You’ve got this — every drop of sweat, every inch lost is a step toward success.",
+    "The path to success is always under construction — keep building with your consistency.",
+    "Remember: consistency will always beat perfection.",
+    "Keep pushing, keep tracking, keep improving — you're closer than you think.",
+    "You're doing an amazing job — don't stop now!",
+    "Each measurement brings you one step closer to your goal!",
+    "Your efforts are paying off, and you're making incredible progress.",
+    "Focus on the process, and the results will follow.",
+    "No step is too small when you're moving toward your goal."
+  ],
+  "measurement_quotes": [
+    "Consistency is key. Small progress is still progress.",
+    "The journey of a thousand miles begins with a single step.",
+    "Tracking your progress is a celebration of your hard work.",
+    "You're not just tracking numbers—you're tracking your growth!",
+    "Every change, no matter how small, is a victory.",
+    "Trust the process. Your effort is paying off.",
+    "Progress may be slow, but quitting won’t make it faster.",
+    "The only bad workout is the one you didn’t do.",
+    "Focus on the process, not just the results.",
+    "Your future self will thank you for staying consistent today.",
+    "Tracking your measurements is more effective than relying on the scale alone.",
+    "Changes in body measurements often happen before the scale shows progress.",
+    "Stay consistent with your measurements to see the true changes over time.",
+    "Remember: muscle weighs more than fat, so focus on how you feel and your measurements!",
+    "Small changes in measurements can indicate big changes in health.",
+    "Taking measurements once a week can help you notice trends without focusing on day-to-day fluctuations.",
+    "Your weight is just one piece of the puzzle—measurements show the full picture!",
+    "Celebrate non-scale victories, like losing inches, feeling stronger, or fitting into your favorite clothes.",
+    "Take measurements around the same time of day each week for consistency.",
+    "Track your progress with a focus on how you feel, not just numbers.",
+    "Consistency today brings results tomorrow!",
+    "Your consistency in tracking makes success inevitable.",
+    "Don’t skip your measurements — they’re your personal roadmap to success!",
+    "Tracking your progress is a commitment to yourself!",
+    "The only way to know your progress is by measuring it.",
+    "Consistency builds results. Stay on track!",
+    "Small, consistent steps lead to big changes.",
+    "Today’s measurement could be your next breakthrough.",
+    "Each measurement is a reflection of your commitment.",
+    "Your hard work is showing, even when the scale doesn’t say so.",
+    "Success doesn’t happen overnight, but tracking can make sure you’re headed in the right direction.",
+    "Habits are the key to transformation. Keep tracking and stay consistent!",
+    "The difference between where you are and where you want to be is in your daily habits.",
+    "Your commitment to the process is what leads to lasting change.",
+    "A healthy habit is the foundation of sustainable progress.",
+    "Results take time—trust the process and track your journey.",
+    "Celebrate the small wins on your way to big results.",
+    "Daily tracking is a reminder that every step counts.",
+    "Progress is built on consistency, and your consistency is your power.",
+    "With every measurement you track, you’re getting closer to your goal.",
+    "The human body is constantly changing, and tracking helps you notice these changes.",
+    "Your body composition (fat vs. muscle) matters more than your weight.",
+    "It’s normal for your weight to fluctuate by a few pounds throughout the day.",
+    "Body measurements can help you identify areas of improvement and celebrate progress.",
+    "The body burns fat while you sleep — consistency is key to seeing results!",
+    "Your metabolism changes as you lose weight, so measuring can help you adjust your plan.",
+    "Muscle mass increases as you work out, which can offset weight loss—measure your inches!",
+    "Losing inches is often more important than losing pounds—track both!",
+    "Strength training builds muscle, which can result in a lower body fat percentage.",
+    "Gaining muscle can help you burn more calories even at rest.",
+    "Your weight doesn’t define your fitness level — muscle mass and body measurements do!",
+    "Regular tracking helps adjust your workouts to fit your goals.",
+    "Workouts affect body measurements faster than the scale.",
+    "Even if the scale doesn’t change much, your body measurements will tell a different story.",
+    "Building muscle increases your metabolism, making your body burn more fat.",
+    "Consistency in exercise and tracking is the best way to achieve lasting body changes.",
+    "Track your progress with love and patience — your body is a work in progress.",
+    "Be proud of every inch you lose and every measurement you gain.",
+    "Your worth isn’t defined by the numbers on the scale.",
+    "Celebrate the journey, not just the destination.",
+    "Every small change is a victory on your wellness journey.",
+    "The best project you can work on is yourself.",
+    "Stay consistent, stay patient — change takes time.",
+    "Your body is strong, and every step you take is a step toward a healthier you.",
+    "Focus on feeling good, not just looking good.",
+    "Celebrate your body and its progress every step of the way.",
+    "Success is the sum of small efforts, repeated day in and day out.",
+    "Your efforts today will pay off tomorrow.",
+    "You are stronger than you think. Keep tracking, keep going!",
+    "Every measurement is a reflection of your hard work and dedication.",
+    "The scale might not always reflect your progress — but your measurements will!",
+    "Trust in yourself, trust in your journey, and trust in the power of consistency.",
+    "You’ve got this — every drop of sweat, every inch lost is a step toward success.",
+    "The path to success is always under construction — keep building with your consistency.",
+    "Remember: consistency will always beat perfection.",
+    "Keep pushing, keep tracking, keep improving — you're closer than you think.",
+    "You're doing an amazing job — don't stop now!",
+    "Each measurement brings you one step closer to your goal!",
+    "Your efforts are paying off, and you're making incredible progress.",
+    "Focus on the process, and the results will follow.",
+    "No step is too small when you're moving toward your goal."
+  ],
+  "water_quotes": [
+    "Your body is made up of around 60% water.",
+    "Even mild dehydration can affect your mood and focus.",
+    "Drinking water helps maintain your body's temperature balance.",
+    "Water cushions and protects your joints.",
+    "Staying hydrated improves physical performance.",
+    "Drinking water helps deliver oxygen throughout your body.",
+    "Your brain is roughly 75% water.",
+    "Water is essential for digestion and nutrient absorption.",
+    "Hydration helps keep your skin looking fresh and glowing.",
+    "Water helps flush toxins from your body.",
+    "Drinking water can reduce hunger cravings.",
+    "Proper hydration can help prevent headaches.",
+    "Hydrated muscles work more efficiently during workouts.",
+    "Drinking a glass of water before meals can help with portion control.",
+    "Cold water can boost your metabolism slightly.",
+    "Water supports kidney function and prevents kidney stones.",
+    "Proper hydration can improve your sleep quality.",
+    "Water helps prevent fatigue and boosts energy levels.",
+    "Water is a natural appetite suppressant.",
+    "Staying hydrated helps with regular bowel movements.",
+    "Hydrate to elevate your day!",
+    "Water today, energy tomorrow!",
+    "One more sip = one more step toward wellness.",
+    "You’re only one glass away from feeling better!",
+    "Water is the most underrated performance enhancer.",
+    "You glow differently when you’re hydrated.",
+    "Don't wait to feel thirsty—drink before you do.",
+    "Every drop counts. Keep sipping!",
+    "Your skin says thank you every time you drink water.",
+    "Hydration is self-care in its simplest form.",
+    "Dehydration can impair your memory.",
+    "Staying hydrated keeps your mind sharp and focused.",
+    "Even a 2% drop in hydration can impact mental performance.",
+    "Water = clearer thoughts + better productivity.",
+    "A hydrated brain is a happy brain.",
+    "Start your morning with a glass of water.",
+    "Drink water 30 minutes before each meal.",
+    "Carry a water bottle so you're never without it.",
+    "Drink water after every restroom break as a habit.",
+    "Make water part of your bedtime routine.",
+    "Add a slice of lemon or cucumber to make water more exciting.",
+    "Herbal teas count toward your daily water intake.",
+    "Use a straw — you might drink more!",
+    "Set hourly water reminders on your phone.",
+    "Eat water-rich foods like cucumber and watermelon.",
+    "Humans can live longer without food than without water.",
+    "Water has zero calories, zero sugar, and all the benefits.",
+    "Drinking water can help prevent hangovers.",
+    "Water helps regulate blood pressure.",
+    "Staying hydrated supports your immune system.",
+    "Small sips, big benefits.",
+    "Your body will thank you later.",
+    "Keep it flowing, keep it glowing!",
+    "Refill your bottle — refill your energy.",
+    "Hydration is the key to better days.",
+    "Drink water before, during, and after your workout.",
+    "Staying hydrated helps reduce post-workout cramps.",
+    "Athletes lose more water through sweat — drink extra!",
+    "Performance drops fast when you're dehydrated.",
+    "Water helps speed up recovery after exercise.",
+    "Water supports detoxification — naturally!",
+    "Hydration is part of any mindful living routine.",
+    "A clear mind starts with a clear system.",
+    "Deep breath, long sip, inner peace.",
+    "Sipping water is a moment of calm.",
+    "Teach kids early that water is the best drink!",
+    "Sugary drinks can’t match the power of water.",
+    "Infuse water with fruit to make it fun for kids.",
+    "Hydrated kids are more alert and focused in school.",
+    "A family that hydrates together stays healthy together.",
+    "Using a refillable bottle helps reduce plastic waste.",
+    "Water is a renewable, powerful source of life.",
+    "Make drinking water a lifestyle, not a chore.",
+    "Staying hydrated is the easiest healthy habit.",
+    "Water is the fuel your body naturally understands.",
+    "You need more water on hot days — keep sipping!",
+    "Cold weather still requires hydration!",
+    "Dry environments increase water loss through breathing.",
+    "You can lose water just sitting in the sun!",
+    "Winter dehydration is real — don’t skip your sips.",
+    "Your water goal is progress, not perfection.",
+    "Logging water helps you build consistency.",
+    "Don't chase perfection — aim for better than yesterday.",
+    "Keep up your streak — you’re doing great!",
+    "Every glass logged is a win.",
+    "This is your friendly sip-reminder!",
+    "Hydration check! Go grab a glass.",
+    "Water you waiting for? Drink up!",
+    "More water, less drama.",
+    "You’re 60% water — act like it!",
+    "Clearer skin, better mood — just add water.",
+    "Your organs run on water — don’t run them dry!",
+    "Keep your joints lubed and moving freely.",
+    "Tired? Hungry? Try water first.",
+    "A hydrated body handles stress better.",
+    "Small changes lead to big results. Start with water.",
+    "One glass at a time — you're doing amazing.",
+    "Your future self will thank you for drinking water today.",
+    "Build your day on a foundation of hydration.",
+    "Sip strong, live long."
+  ]
+}

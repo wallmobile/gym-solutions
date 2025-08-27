@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>9946901414-ujseirr2ogmsf8aunngbsipei97kkv9s.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.9946901414-ujseirr2ogmsf8aunngbsipei97kkv9s</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>9946901414-1f5kdqeqjsq40m8vgfcsek22m7gp9t5b.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBCpzEqP2Zadswpud0wLhjn9WEzojpEq94</string>
+	<key>GCM_SENDER_ID</key>
+	<string>9946901414</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.ydl.customeruniversal</string>
+	<key>PROJECT_ID</key>
+	<string>ydl-customer-universal</string>
+	<key>STORAGE_BUCKET</key>
+	<string>ydl-customer-universal.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:9946901414:ios:50d1fe7d01bdaa4091bd67</string>
+	<key>DATABASE_URL</key>
+	<string>https://ydl-customer-universal.firebaseio.com</string>
+</dict>
+</plist>
